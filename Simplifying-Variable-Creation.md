@@ -1,4 +1,4 @@
-The variable creation in Pacaya Playground is simple and type-safe. 
+Creating variables in Pacaya Playground is simple and type-safe. 
 
 There are two types of variables: 
 - `PredictedVar`
